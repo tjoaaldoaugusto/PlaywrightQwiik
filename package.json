@@ -1,0 +1,20 @@
+{
+  "name": "playwright-qwiik",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "bdd": "cucumber-js --require /Users/aldoaugusto/AutomationProject/Playwright-Qwiik/support/*.js --require /Users/aldoaugusto/AutomationProject/Playwright-Qwiik/tests/features/*.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.3.0",
+    "@playwright/test": "^1.57.0",
+    "playwright": "^1.57.0",
+    "playwright-bdd": "^8.4.2",
+    "supertest": "^7.1.4"
+  }
+}

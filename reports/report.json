@@ -1,0 +1,455 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-management-api;create-a-new-user",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Create a new user",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2819205740
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      "email",
+                      "gender",
+                      "status"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Hika",
+                      "hika@example.com",
+                      "male",
+                      "active"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I send a POST request to \"/users\" with the following data:",
+            "match": {
+              "location": "tests/steps/api.step.js:6"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 511607253,
+              "error_message": "Error: Authentication failed. Please check your API token.\n    at CustomWorld.<anonymous> (/Users/aldoaugusto/AutomationProject/Playwright-Qwiik/tests/steps/api.step.js:15:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should receive a response with status code 200",
+            "match": {
+              "location": "tests/steps/api.step.js:50"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "The response should contain user details",
+            "match": {
+              "location": "tests/steps/api.step.js:56"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 264915761
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-management-api;get-user-details",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Get user details",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1555948276
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "I send a GET request to \"/users/{userId}\"",
+            "match": {
+              "location": "tests/steps/api.step.js:26"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 473136,
+              "error_message": "Error: User ID is not defined. Make sure the user was created successfully.\n    at CustomWorld.<anonymous> (/Users/aldoaugusto/AutomationProject/Playwright-Qwiik/tests/steps/api.step.js:28:15)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should receive a response with status code 200",
+            "match": {
+              "location": "tests/steps/api.step.js:50"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The response should contain user details",
+            "match": {
+              "location": "tests/steps/api.step.js:56"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 356047134
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "user-management-api;update-user-details",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Update user details",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1481766209
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      "email",
+                      "gender",
+                      "status"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Tomoki",
+                      "hika@example.com",
+                      "female",
+                      "inactive"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I send a PUT request to \"/users/{userId}\" with the following data:",
+            "match": {
+              "location": "tests/steps/api.step.js:37"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 552529,
+              "error_message": "Error: User ID is not defined. Make sure the user was created successfully.\n    at CustomWorld.<anonymous> (/Users/aldoaugusto/AutomationProject/Playwright-Qwiik/tests/steps/api.step.js:39:15)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I should receive a response with status code 200",
+            "match": {
+              "location": "tests/steps/api.step.js:50"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "The response should contain the updated user details",
+            "match": {
+              "location": "tests/steps/api.step.js:75"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 287581126
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-management-api",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Management API",
+    "tags": [],
+    "uri": "tests/features/api.feature"
+  },
+  {
+    "description": "    As a customer\n    I want to purchase a product\n    So i can complete the order",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout-process;success-to-checkout",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Success to checkout",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1553491346
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I am logging as user",
+            "match": {
+              "location": "tests/steps/sorting.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1670003351
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I add the products to the cart",
+            "match": {
+              "location": "tests/steps/checkout.step.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 768101020
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "firstName",
+                      "lastName",
+                      "postalCode"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "ASD",
+                      "DSA",
+                      "1234"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I provide the shipping information",
+            "match": {
+              "location": "tests/steps/checkout.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 194780448
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I review the order",
+            "match": {
+              "location": "tests/steps/checkout.step.js:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87236445
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I able too see successfull order",
+            "match": {
+              "location": "tests/steps/checkout.step.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12291972
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 433717801
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout-process",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkout Process",
+    "tags": [],
+    "uri": "tests/features/checkout.feature"
+  },
+  {
+    "description": "    As a user of a website\n    I want to sort a product\n    So that i can view it in desire order",
+    "elements": [
+      {
+        "description": "",
+        "id": "product-sorting;sort-a-product",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Sort a product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1453122640
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I am logging as user",
+            "match": {
+              "location": "tests/steps/sorting.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1249397716
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I sort a product by \"Price low to high\"",
+            "match": {
+              "location": "tests/steps/sorting.step.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 345942609
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "Product should be show sorted by \"Price low to high\"",
+            "match": {
+              "location": "tests/steps/sorting.step.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16130508
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 225083996
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "product-sorting",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Product Sorting",
+    "tags": [],
+    "uri": "tests/features/sorting.feature"
+  }
+]
